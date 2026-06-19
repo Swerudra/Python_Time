@@ -1,0 +1,19 @@
+n = input()
+
+sum = 0
+pos = 1
+
+for i in range(len(n) - 1, -1, -1):
+    if pos > 1:
+        prime = True
+        for j in range(2, int(pos ** 0.5) + 1):
+            if pos % j == 0:
+                prime = False
+                break
+
+        if prime:
+            sum += int(n[i])
+
+    pos += 1
+
+print(sum)
