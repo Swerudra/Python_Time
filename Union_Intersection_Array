@@ -1,0 +1,10 @@
+ar = [4,6,8,2,1,9]
+arr = [3,5,4,7,9]
+
+//Union
+for i in ar:
+    if i in arr:    
+        print(i,end = " ") 
+
+print( "Union: ", set(ar) | set(arr))
+print( "Intersection: ", set(ar) & set(arr))
